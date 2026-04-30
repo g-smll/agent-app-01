@@ -1,0 +1,17 @@
+# LangChain & LangGraph 核心包
+langchain>=1.0.0
+langgraph>=1.1.0
+langchain-core>=1.3.0
+
+# LLM 集成 - OpenAI 兼容接口（可通过 base_url 调用百炼模型）
+langchain-openai>=0.1.0
+
+# 百炼/DashScope 原生集成（支持所有百炼模型）
+langchain-community>=0.3.0
+dashscope>=1.22.2
+
+# 调试与可观测性
+langsmith>=0.7.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
