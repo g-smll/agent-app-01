@@ -26,8 +26,9 @@ agent = create_agent(
     system_prompt="你是智能助手，可调用工具回答"
 )
 
-# 3. 运行
-res = agent.invoke({
-    "messages": [{"role": "user", "content": "上海天气如何？"}]
-})
-print(res["messages"][-1].content)
+# 3. 直接运行（python main.py）
+if __name__ == "__main__":
+    res = agent.invoke({
+        "messages": [{"role": "user", "content": "上海天气如何？"}]
+    })
+    print(res["messages"][-1].content)

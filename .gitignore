@@ -19,6 +19,9 @@ venv/
 # Qoder
 .qoder/
 
+# LangGraph CLI
+.langgraph_api/
+
 # OS
 Thumbs.db
 .DS_Store

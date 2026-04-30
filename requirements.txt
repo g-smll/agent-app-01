@@ -13,5 +13,8 @@ dashscope>=1.22.2
 # 调试与可观测性
 langsmith>=0.7.0
 
+# LangGraph CLI（本地开发服务器）
+langgraph-cli[inmem]>=0.4.20
+
 # 环境变量管理
 python-dotenv>=1.0.0

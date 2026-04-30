@@ -1,0 +1,8 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "agent": "./main.py:agent"
+    },
+    "env": "./.env",
+    "python_version": "3.13"
+}
