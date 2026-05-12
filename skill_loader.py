@@ -146,14 +146,18 @@ def create_skill_executor_tool(skills_dir: str = "skills"):
         # 解析参数（按空格分隔）
         args = params.split() if params.strip() else []
 
-        # 执行脚本
+        # 执行脚本（强制 UTF-8 编码，避免 Windows GBK 问题）
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "utf-8"
         try:
             result = subprocess.run(
                 [sys.executable, script_path] + args,
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 cwd=os.path.join(skills_dir, skill_name),
+                env=env,
             )
 
             # 返回结果：优先 stdout，失败时返回 stderr
